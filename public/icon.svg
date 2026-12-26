@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#2a1b12"/>
+  <circle cx="256" cy="256" r="228" fill="#3a2518" stroke="#f0b843" stroke-width="10"/>
+  <!-- Stone pillars -->
+  <rect x="176" y="378" width="32" height="44" rx="5" fill="#7c756b"/>
+  <rect x="304" y="378" width="32" height="44" rx="5" fill="#7c756b"/>
+  <rect x="240" y="378" width="32" height="40" rx="5" fill="#635d54"/>
+  <!-- Timber sleepers & deck -->
+  <rect x="148" y="356" width="216" height="24" rx="6" fill="#4f2d18"/>
+  <rect x="164" y="346" width="184" height="12" rx="4" fill="#6e4020"/>
+  <!-- Anthill clay silo body -->
+  <path d="M188 346 C158 296, 152 248, 178 212 L334 212 C360 248, 354 296, 324 346 Z" fill="#b4532c"/>
+  <path d="M178 212 L334 212 C350 240, 352 268, 344 296 L168 296 C160 268, 162 240, 178 212 Z" fill="#c76438" opacity="0.45"/>
+  <!-- Horizontal plaster rings -->
+  <ellipse cx="256" cy="260" rx="84" ry="8" fill="none" stroke="#8a3c1f" stroke-width="5"/>
+  <ellipse cx="256" cy="298" rx="86" ry="8" fill="none" stroke="#8a3c1f" stroke-width="5"/>
+  <!-- Stepped thatch roof -->
+  <path d="M114 218 L256 122 L398 218 Z" fill="#b88d3a"/>
+  <path d="M144 184 L256 100 L368 184 Z" fill="#cfa34b"/>
+  <path d="M182 148 L256 80 L330 148 Z" fill="#f0b843"/>
+  <!-- Top knot -->
+  <ellipse cx="256" cy="76" rx="18" ry="14" fill="#f0b843"/>
+  <rect x="242" y="82" width="28" height="7" rx="3" fill="#593518"/>
+</svg>

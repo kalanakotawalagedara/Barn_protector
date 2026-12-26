@@ -1,0 +1,14 @@
+{
+  "appId": "com.barnprotector.game",
+  "appName": "Barn Protector",
+  "webDir": "dist",
+  "backgroundColor": "#2a1b12",
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
