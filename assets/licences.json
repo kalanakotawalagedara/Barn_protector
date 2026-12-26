@@ -1,0 +1,108 @@
+{
+  "assets": [
+    {
+      "name": "sling.mp3",
+      "path": "assets/audio/sling.mp3",
+      "author": "ElevenLabs Sound Effects v2 (fal)",
+      "licence": "ElevenLabs, may ship inside a game, not as standalone files",
+      "source_page": "https://elevenlabs.io",
+      "bytes": 15716
+    },
+    {
+      "name": "clapper.mp3",
+      "path": "assets/audio/clapper.mp3",
+      "author": "ElevenLabs Sound Effects v2 (fal)",
+      "licence": "ElevenLabs, may ship inside a game, not as standalone files",
+      "source_page": "https://elevenlabs.io",
+      "bytes": 30136
+    },
+    {
+      "name": "rat.mp3",
+      "path": "assets/audio/rat.mp3",
+      "author": "ElevenLabs Sound Effects v2 (fal)",
+      "licence": "ElevenLabs, may ship inside a game, not as standalone files",
+      "source_page": "https://elevenlabs.io",
+      "bytes": 13208
+    },
+    {
+      "name": "bird.mp3",
+      "path": "assets/audio/bird.mp3",
+      "author": "ElevenLabs Sound Effects v2 (fal)",
+      "licence": "ElevenLabs, may ship inside a game, not as standalone files",
+      "source_page": "https://elevenlabs.io",
+      "bytes": 18224
+    },
+    {
+      "name": "monkey.mp3",
+      "path": "assets/audio/monkey.mp3",
+      "author": "ElevenLabs Sound Effects v2 (fal)",
+      "licence": "ElevenLabs, may ship inside a game, not as standalone files",
+      "source_page": "https://elevenlabs.io",
+      "bytes": 22612
+    },
+    {
+      "name": "elephant.mp3",
+      "path": "assets/audio/elephant.mp3",
+      "author": "ElevenLabs Sound Effects v2 (fal)",
+      "licence": "ElevenLabs, may ship inside a game, not as standalone files",
+      "source_page": "https://elevenlabs.io",
+      "bytes": 49571
+    },
+    {
+      "name": "thud.mp3",
+      "path": "assets/audio/thud.mp3",
+      "author": "ElevenLabs Sound Effects v2 (fal)",
+      "licence": "ElevenLabs, may ship inside a game, not as standalone files",
+      "source_page": "https://elevenlabs.io",
+      "bytes": 13208
+    },
+    {
+      "name": "day.mp3",
+      "path": "assets/audio/day.mp3",
+      "author": "ElevenLabs Sound Effects v2 (fal)",
+      "licence": "ElevenLabs, may ship inside a game, not as standalone files",
+      "source_page": "https://elevenlabs.io",
+      "bytes": 241414
+    },
+    {
+      "name": "rain.mp3",
+      "path": "assets/audio/rain.mp3",
+      "author": "ElevenLabs Sound Effects v2 (fal)",
+      "licence": "ElevenLabs, may ship inside a game, not as standalone files",
+      "source_page": "https://elevenlabs.io",
+      "bytes": 241414
+    },
+    {
+      "name": "drum.mp3",
+      "path": "assets/audio/drum.mp3",
+      "author": "ElevenLabs Sound Effects v2 (fal)",
+      "licence": "ElevenLabs, may ship inside a game, not as standalone files",
+      "source_page": "https://elevenlabs.io",
+      "bytes": 49571
+    },
+    {
+      "id": "",
+      "name": "fonts",
+      "author": "Catherine Leigh Schmidt",
+      "licence": "OFL 1.1",
+      "source_page": "https://fonts.google.com/specimen/Yatra+One",
+      "url": "https://github.com/google/fonts/raw/main/ofl/yatraone/YatraOne-Regular.ttf",
+      "final_host": "raw.githubusercontent.com",
+      "downloads": [
+        {
+          "url": "https://github.com/google/fonts/raw/main/ofl/yatraone/YatraOne-Regular.ttf",
+          "final_host": "raw.githubusercontent.com",
+          "sha256": "c47a94a4edf30f4eae0ca1c84777f4b70bc350221b6249de6b64fefdded2d3cd",
+          "bytes": 276324
+        }
+      ],
+      "date": "2026-12-26",
+      "path": "assets/fonts",
+      "files": [
+        "YatraOne-Regular.ttf"
+      ],
+      "bytes": 276324,
+      "converted_from": {}
+    }
+  ]
+}

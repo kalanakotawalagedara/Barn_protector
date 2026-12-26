@@ -1,0 +1,51 @@
+; Engine configuration file.
+
+config_version=5
+
+[application]
+
+config/name="Vee Bissa"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.6")
+
+[display]
+
+; Change the base size to suit the game, for example 480x854 for portrait.
+window/size/viewport_width=1280
+window/size/viewport_height=720
+; canvas_items scales 2D to the browser; expand fills the window and adapts
+; to any aspect ratio without black bars. Build UI with Control anchors so it
+; centers on every screen — never hardcode pixel positions.
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+anti_aliasing/quality/msaa_3d=2
+lights_and_shadows/directional_shadow/size=2048
+
+[gui]
+
+theme/custom_font="res://emoji_fallback/emoji_fallback_font.tres"
+theme/custom="res://fallback_fonts/_agon_default_theme.tres"
+theme/custom="res://fallback_fonts/_agon_default_theme.tres"
+theme/custom="res://fallback_fonts/_agon_default_theme.tres"
+theme/custom="res://fallback_fonts/_agon_default_theme.tres"
+theme/custom="res://fallback_fonts/_agon_default_theme.tres"
+
+
+
+
+
+
+
+
+
+
+
+[autoload]
+
+GameInput="*res://scaffold/game_input.gd"
+GameAudio="*res://scaffold/game_audio.gd"
+AgonDebug="*res://scaffold/agon_debug.gd"
